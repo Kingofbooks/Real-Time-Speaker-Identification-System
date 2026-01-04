@@ -102,8 +102,54 @@ Microphone Input
 ## How to Run
 ### Install dependencies
 pip install numpy librosa scikit-learn sounddevice joblib matplotlib
+Run live speaker identification
+python live_predict.py
+
+## Requirements
+
+Microphone access
+16 kHz audio input
+Python 3.8 or higher
+
+---
 
 
+## Results & Observations
 
+- The model accurately distinguishes speakers in real time
+- Performance remains stable across different loudness levels
+- Whispered speech shows weaker harmonic structure but remains identifiable
+- MFCC features effectively capture speaker-specific spectral patterns
 
+---
 
+## Limitations
+
+- Currently supports a limited number of speakers
+- Performance depends on recording conditions
+- Background noise may affect confidence scores
+
+---
+
+## Future Work
+
+- Add speech-to-text (STT) integration
+- Support multiple speakers
+- Implement unknown-speaker rejection
+- Improve temporal smoothing for live predictions
+- Deploy as a web or desktop application
+
+---
+
+## What I Learned
+
+- Practical application of STFT and spectrograms
+- Feature engineering for speech signals using MFCCs
+- Building robust machine learning pipelines for audio data
+- Real-time audio processing and inference
+- Bridging signal processing intuition with machine learning
+
+---
+
+## Conclusion
+This project demonstrates a complete real-time audio intelligence system built from first principles, combining digital signal processing techniques with machine learning to solve a real-world problem.
