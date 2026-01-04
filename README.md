@@ -24,7 +24,8 @@ The system works reliably across different speaking styles, including **normal s
 
 ### Live Speaker Identification (Terminal Output)
 
-![Live Prediction](<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/c25589c1-0fbb-40ec-8447-5da1f1548337" />)
+![Live Prediction]
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/c25589c1-0fbb-40ec-8447-5da1f1548337" />
 
 The system continuously listens to short audio segments and outputs:
 - Predicted speaker
@@ -49,7 +50,8 @@ Microphone Input
 
 ### Spectrogram Comparison (Whisper vs Loud Speech)
 
-![Spectrogram Comparison](<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/914de2f1-5ff1-47b3-86f2-9fcdd50f95d9" />)
+![Spectrogram Comparison]
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/914de2f1-5ff1-47b3-86f2-9fcdd50f95d9" />
 
 **Observation:**
 - Loud speech shows strong harmonic structure
@@ -97,6 +99,7 @@ Microphone Input
 ## How to Run
 ### Install dependencies
 pip install numpy librosa scikit-learn sounddevice joblib matplotlib
+
 
 
 
