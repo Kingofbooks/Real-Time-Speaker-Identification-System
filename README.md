@@ -83,6 +83,9 @@ Microphone Input
 - Cross-validation accuracy: **100%**
 - Robust confidence margins (not random guessing)
 
+![Dataset & Training]
+<img width="1920" height="907" alt="Image" src="https://github.com/user-attachments/assets/d494cc82-ebe8-4280-ba53-5ae557c76e8b" />
+
 ---
 
 ## Technologies Used
@@ -99,6 +102,7 @@ Microphone Input
 ## How to Run
 ### Install dependencies
 pip install numpy librosa scikit-learn sounddevice joblib matplotlib
+
 
 
 
